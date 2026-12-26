@@ -1,18 +1,17 @@
-# Projeto de Portfólio QA - E-commerce ServeRest
+# Portfólio de Estudos em QA — ServeRest
 
-Projeto prático de Garantia da Qualidade (QA) desenvolvido para validar os fluxos críticos da plataforma ServeRest (Web e API).
+O objetivo é documentar minha evolução na área de QA, passando do planejamento manual até testes de API e os primeiros passos em automação E2E.
 
-## Escopo de Testes
-* Cadastro de Usuários
-* Autenticação (Login)
-* Busca e Listagem de Produtos
+## O que foi construído até agora
 
-## Estratégia e Tipos de Teste (Baseado no Syllabus CTFL)
-* **Testes Funcionais:** Validação de regras de negócio, campos obrigatórios e fluxos de exceção.
-* **Testes Exploratórios:** Navegação livre para identificar falhas de usabilidade, layout e mensagens de erro.
-* **Testes de Regressão:** Reexecução dos cenários principais após cadastros e alterações de dados.
-* **Testes de API:** Validação de status codes e contratos de resposta utilizando Postman.
-* **Automação E2E:** Scripts automatizados para os cenários críticos de login com Cypress.
+* **`casos-de-teste/`**: cenários de cadastro e login escritos em BDD (Gherkin), cobrindo fluxos principais e de exceção.
+* **`reporte-bugs/`**: registro de testes exploratórios e evidências de falhas encontradas durante a navegação.
+* **`api-postman/`**: coleção do Postman (`serverest-api.postman_collection.json`) com requisições `POST` e `GET` para cadastro, login e consulta de usuários, utilizando apenas massa de dados fictícia.
+* **`automacao-cypress/`**: primeiros testes automatizados E2E em Cypress (`login.cy.js`) validando fluxos negativos da tela de login — senha inválida e campos obrigatórios vazios — com seletores `data-testid` e asserções.
 
-## Ferramentas Utilizadas
-* Git / GitHub | VS Code | Postman | Cypress
+## Ferramentas utilizadas
+
+* **Git / GitHub** — versionamento e organização do portfólio.
+* **VS Code** — escrita dos arquivos Markdown e scripts de teste.
+* **Postman** — execução e exportação das requisições da API.
+* **Cypress** — automação dos testes E2E no navegador.
